@@ -6,7 +6,7 @@
 
 
 <img width="350" height="220" alt="ask your dashboard" src="https://github.com/user-attachments/assets/e404cf58-411b-40ec-bb94-55b439d31d5c" />
-<img width="1000" height="700" alt="Dshboard" src="https://github.com/user-attachments/assets/ccea0357-0cbd-41a8-b50a-14750123d3de" />
+<img width="1300" height="650" alt="Dshboard" src="https://github.com/user-attachments/assets/ccea0357-0cbd-41a8-b50a-14750123d3de" />
 <img width="1770" height="456" alt="Forecast" src="https://github.com/user-attachments/assets/883bb588-5d6e-4a78-a4af-ccc39135b9cc" />
 <img width="1037" height="156" alt="Predicted tariff" src="https://github.com/user-attachments/assets/8f52e8fa-320e-45a5-bb32-7f32c4e58a2d" />
 
