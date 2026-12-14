@@ -4,7 +4,9 @@
 
 ### 📊 An interactive Excel dashboard for West Bengal households
 
-![Excel](https://img.shields.io/badge/Made%20with-Excel-217346?logo=microsoftexcel&logoColor=white)
+
+<img width="496" height="492" alt="ask your dashboard" src="https://github.com/user-attachments/assets/e404cf58-411b-40ec-bb94-55b439d31d5c" />
+
 ![Households](https://img.shields.io/badge/Households-1%2C000-blue)
 ![Districts](https://img.shields.io/badge/Districts-23-orange)
 ![Providers](https://img.shields.io/badge/Providers-CESC%20%7C%20WBSEDCL-yellow)
