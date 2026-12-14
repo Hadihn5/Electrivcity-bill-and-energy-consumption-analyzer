@@ -6,16 +6,21 @@
 
 
 <img width="496" height="492" alt="ask your dashboard" src="https://github.com/user-attachments/assets/e404cf58-411b-40ec-bb94-55b439d31d5c" />
+<img width="1280" height="577" alt="Dshboard" src="https://github.com/user-attachments/assets/ccea0357-0cbd-41a8-b50a-14750123d3de" />
+<img width="1770" height="456" alt="Forecast" src="https://github.com/user-attachments/assets/883bb588-5d6e-4a78-a4af-ccc39135b9cc" />
+<img width="1037" height="156" alt="Predicted tariff" src="https://github.com/user-attachments/assets/8f52e8fa-320e-45a5-bb32-7f32c4e58a2d" />
 
-![Households](https://img.shields.io/badge/Households-1%2C000-blue)
-![Districts](https://img.shields.io/badge/Districts-23-orange)
-![Providers](https://img.shields.io/badge/Providers-CESC%20%7C%20WBSEDCL-yellow)
+
+
+
+
 
 [🎯 Findings](#-key-findings) · [✨ Features](#-features) · [🚀 Get Started](#-get-started) · [⚠️ Limitations](#%EF%B8%8F-limitations)
 
 </div>
 
----
+
+
 
 ## 📖 About
 
